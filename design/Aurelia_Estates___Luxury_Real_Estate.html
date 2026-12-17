@@ -1,0 +1,1072 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurelia Estates — Luxury Real Estate &amp; Architectural Residences</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cb7f03aeea3a28e9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'champagne-gold': '#C5A467',
+        'champagne-gold-soft': '#E5C282',
+        'light-primary': '#032517',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B3B2B',
+        'light-on-primary-container': '#D5FAE2',
+        'light-secondary': '#755A25',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEFD7',
+        'light-on-secondary-container': '#412D00',
+        'light-tertiary': '#361618',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#DEE4DD',
+        'light-on-surface-variant': '#424843',
+        'light-outline': '#727973',
+        'light-outline-variant': '#C1C8C2',
+        'light-inverse-surface': '#1C1C19',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#ABCFB8',
+        'dark-primary': '#ABCFB8',
+        'dark-on-primary': '#163627',
+        'dark-primary-container': '#1B3B2B',
+        'dark-on-primary-container': '#D5FAE2',
+        'dark-secondary': '#E5C282',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#5D4511',
+        'dark-on-secondary-container': '#FFEFD7',
+        'dark-tertiary': '#F0B9B9',
+        'dark-on-tertiary': '#492627',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#424843',
+        'dark-on-surface-variant': '#C1C8C2',
+        'dark-outline': '#8B928C',
+        'dark-outline-variant': '#424843',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#1C1C19',
+        'dark-inverse-primary': '#456553',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '72px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '56px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.15px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-hover': '450ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:opsz,wght@5..1200,400..700&amp;family=Poppins:wght@300;400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <!-- Portfolio Demo Top Strip -->
+  <div class="bg-light-primary text-light-on-primary py-gutter-xs px-gutter-lg border-b border-champagne-gold/30">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+      <span class="font-body text-label-md uppercase tracking-widest text-champagne-gold-soft">Concept Website – Portfolio Demo</span>
+      <span class="font-body text-body-sm text-light-on-primary-container hidden sm:inline">Fictional luxury real estate showcase · Hyderabad, India</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-light-surface/95 border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <!-- Brand Logo -->
+      <a href="#home" class="inline-flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-champagne-gold rounded-sm">
+        <svg class="w-9 h-9 text-light-primary shrink-0" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="2" width="36" height="36" rx="2" stroke="currentColor" stroke-width="1.5"></rect>
+          <path d="M12 30L20 10L28 30" stroke="#C5A467" stroke-width="1.75" stroke-linecap="square"></path>
+          <path d="M15 23H25" stroke="currentColor" stroke-width="1.5"></path>
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-light-on-surface leading-none tracking-tight">Aurelia Estates</span>
+          <span class="font-body text-label-sm uppercase tracking-widest text-light-secondary">Private Residences</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="#home" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change">Home</a>
+        <a href="#properties" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change">Properties</a>
+        <a href="#about" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change">About</a>
+        <a href="#services" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change">Services</a>
+        <a href="#journal" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change">Journal</a>
+        <a href="#contact" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="flex items-center gap-gutter-md">
+        <a href="#properties" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-sm bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne-gold transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Explore Properties</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne-gold transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="lg:hidden border-t border-light-outline-variant bg-light-surface px-gutter-lg py-gutter-lg" hidden>
+      <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-md">
+        <a href="#home" class="mobile-nav-link font-body text-body-md text-light-on-surface py-gutter-xs border-b border-light-outline-variant/50">Home</a>
+        <a href="#properties" class="mobile-nav-link font-body text-body-md text-light-on-surface py-gutter-xs border-b border-light-outline-variant/50">Properties</a>
+        <a href="#about" class="mobile-nav-link font-body text-body-md text-light-on-surface py-gutter-xs border-b border-light-outline-variant/50">About</a>
+        <a href="#services" class="mobile-nav-link font-body text-body-md text-light-on-surface py-gutter-xs border-b border-light-outline-variant/50">Services</a>
+        <a href="#journal" class="mobile-nav-link font-body text-body-md text-light-on-surface py-gutter-xs border-b border-light-outline-variant/50">Journal</a>
+        <a href="#contact" class="mobile-nav-link font-body text-body-md text-light-on-surface py-gutter-xs border-b border-light-outline-variant/50">Contact</a>
+        <a href="#properties" class="mobile-nav-link mt-gutter-sm inline-flex items-center justify-center px-gutter-lg py-3 rounded-sm bg-light-primary text-light-on-primary font-body text-label-lg">
+          <span data-design-text-token="label-lg">Explore Properties</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="min-h-screen">
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-light-primary overflow-hidden">
+      <div class="relative min-h-[600px] lg:min-h-[680px] flex items-center">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBX-LoG5iEmH9ugQszkjUconqMmbHcXZPaK-XePRNED7p4jqoGvyvhFnrZnDAIL5Ukv5940v7WmANT4oO8hqXWyjQcM0RSuzT1ifLH4WqAF3GNZPojtHBrj4lZgDXRWmFQnQWvbJDbz4QOTcjCfKkmYoijMYol4li-q9kEjzLyQZQJvsd9yM2av7wIiF9vNIL7cD6CABapOXbUGCQCaN-qmcuA2KgeY752duZ58hDTo5eJr8A" alt="Luxury modern cantilevered villa with infinity pool at golden hour" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="2549dc07a992a349===../../images/hero_villa.jpg">
+        <!-- Directional contrast scrim -->
+        <div class="absolute inset-0 bg-gradient-to-r from-light-primary/95 via-light-primary/80 to-light-primary/45"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto w-full px-gutter-lg py-section lg:py-section-lg">
+          <div class="max-w-2xl flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <span class="w-8 h-px bg-champagne-gold"></span>
+              <span class="font-body text-label-md uppercase tracking-widest text-champagne-gold-soft" data-design-text-token="label-md">Hyderabad · Curated Estates</span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">
+              Find a Place Beyond Ordinary.
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary-container max-w-xl text-pretty">
+              Discover exceptional homes and extraordinary spaces.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="#properties" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-sm bg-champagne-gold text-light-primary font-body text-label-lg hover:bg-champagne-gold-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne-gold transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Explore Properties</span>
+              </a>
+
+              <a href="#services" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-sm border border-light-on-primary/60 bg-light-primary/40 text-light-on-primary font-body text-label-lg hover:bg-light-on-primary hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne-gold transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Our Services</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Property Search Panel -->
+    <section aria-label="Property Search" class="relative z-20 px-gutter-lg -mt-12 md:-mt-16">
+      <div class="max-w-7xl mx-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg md:p-gutter-xl">
+        <form id="property-search-form" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md items-end">
+          <!-- Location -->
+          <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-wider text-light-on-surface-variant">Location</span>
+            <select id="filter-location" class="w-full px-gutter-md py-3 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="all">All Locations</option>
+              <option value="Jubilee Hills">Jubilee Hills</option>
+              <option value="Banjara Hills">Banjara Hills</option>
+              <option value="Financial District">Financial District</option>
+            </select>
+          </label>
+
+          <!-- Property Type -->
+          <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-wider text-light-on-surface-variant">Property Type</span>
+            <select id="filter-type" class="w-full px-gutter-md py-3 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="all">All Property Types</option>
+              <option value="Villa">Luxury Villa</option>
+              <option value="Penthouse">Penthouse</option>
+              <option value="Sky Residence">Sky Residence</option>
+              <option value="Duplex">Duplex</option>
+            </select>
+          </label>
+
+          <!-- Minimum Budget -->
+          <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-wider text-light-on-surface-variant">Minimum Budget</span>
+            <select id="filter-min-budget" class="w-full px-gutter-md py-3 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="0">No Minimum</option>
+              <option value="8">₹ 8.00 Cr</option>
+              <option value="12">₹ 12.00 Cr</option>
+              <option value="18">₹ 18.00 Cr</option>
+              <option value="22">₹ 22.00 Cr</option>
+            </select>
+          </label>
+
+          <!-- Maximum Budget -->
+          <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-wider text-light-on-surface-variant">Maximum Budget</span>
+            <select id="filter-max-budget" class="w-full px-gutter-md py-3 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="999">No Maximum</option>
+              <option value="12">₹ 12.00 Cr</option>
+              <option value="18">₹ 18.00 Cr</option>
+              <option value="25">₹ 25.00 Cr</option>
+              <option value="35">₹ 35.00 Cr</option>
+            </select>
+          </label>
+
+          <!-- Search Properties Button -->
+          <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-sm bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne-gold transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+            <span data-design-text-token="label-lg">Search Properties</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Featured Properties Section -->
+    <section id="properties" class="py-section lg:py-section-lg px-gutter-lg">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-2xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg border-b border-light-outline-variant pb-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-body text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">Curated Portfolio · Hyderabad</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Featured Residences
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              A handpicked collection of architectural villas, sky penthouses, and private estates across Hyderabad&#39;s premier residential enclaves.
+            </p>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <span id="property-count-label" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Showing 6 of 6 residences</span>
+            <button id="reset-filters-btn" type="button" class="font-body text-label-lg text-light-primary underline underline-offset-4 hover:text-light-secondary transition-colors" hidden>
+              Reset Filters
+            </button>
+          </div>
+        </div>
+
+        <!-- 6 Property Cards Grid -->
+        <div id="properties-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-xl items-stretch">
+          <!-- Property 1 -->
+          <article data-property-card data-location="Jubilee Hills" data-type="Villa" data-price="24.5" data-name="The Verandah Estate" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+            <div class="relative aspect-[4/3] overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJSNFv2gSaQDUpbPp2G8AdIZ--XokjXJZ2BjCnAmHIzoXRNG-Qj_zoTyTx31N3ZpUjvEsr4dGzhQn6R5UwUUOmSUPnQymhjTdJwtBJC_DEkMjWQq_8miJzeIQyDpBzIptBF4h2vCf95zzt207Pu5azx2_5O678baOHseb4Wk27BT6eo5ya9bA4dpMzmpLNTqxTc0oR3AIFlk13d9WUp_MSwtDVOpvG8ouwcETy-xlt6b8sA5dj1YiZjL_XBQ" alt="The Verandah Estate in Jubilee Hills" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="e6947647a33b2f4f===../../images/prop_jubilee_villa.jpg">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-sm bg-light-surface/95 text-light-on-surface border border-light-outline-variant font-body text-label-sm uppercase tracking-wider">Villa</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-body text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">Jubilee Hills, Hyderabad</p>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">The Verandah Estate</h3>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-baseline justify-between">
+                  <p class="font-headline text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">₹ 24.50 Cr</p>
+                  <button type="button" class="enquire-property-btn font-body text-label-lg text-light-secondary hover:text-light-primary transition-colors">Enquire →</button>
+                </div>
+                <div class="pt-gutter-md border-t border-light-outline-variant grid grid-cols-3 gap-gutter-sm text-light-on-surface-variant">
+                  <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">5 Beds</span>
+                  <span class="font-body text-body-sm tabular-nums text-center" data-design-text-token="body-sm">6 Baths</span>
+                  <span class="font-body text-body-sm tabular-nums text-right" data-design-text-token="body-sm">9,200 sq. ft.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property 2 -->
+          <article data-property-card data-location="Banjara Hills" data-type="Penthouse" data-price="16.8" data-name="Sovereign Sky Penthouse" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+            <div class="relative aspect-[4/3] overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwxFMbtTHQHsfjD5pDlh0bMwJ_e_v87BzqHmPwuGmCSKXopd6POSF9vQS24g2PXyEemYJmLD8nIhH3Ui7izb7CyPUuO43jiwWBJ-RMJ73tGlAMKc0qaKSwTfXUWsMtJmkQhR5s9skUJ7o4gFikx7ur7VAObDpxzAfdUKYYN4re5Z3wZ6ZuxIeWAcNxw86F10PJCLNjSiBqLMF-p0yJwIcc1kHa0GeZ9pxq22B5-U0uJkH-oGZLkJKEpcZyXoDLgZA" alt="Sovereign Sky Penthouse in Banjara Hills" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="690ad0eeeb60d476===../../images/prop_banjara_penthouse.jpg">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-sm bg-light-surface/95 text-light-on-surface border border-light-outline-variant font-body text-label-sm uppercase tracking-wider">Penthouse</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-body text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">Banjara Hills, Hyderabad</p>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Sovereign Sky Penthouse</h3>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-baseline justify-between">
+                  <p class="font-headline text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">₹ 16.80 Cr</p>
+                  <button type="button" class="enquire-property-btn font-body text-label-lg text-light-secondary hover:text-light-primary transition-colors">Enquire →</button>
+                </div>
+                <div class="pt-gutter-md border-t border-light-outline-variant grid grid-cols-3 gap-gutter-sm text-light-on-surface-variant">
+                  <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">4 Beds</span>
+                  <span class="font-body text-body-sm tabular-nums text-center" data-design-text-token="body-sm">5 Baths</span>
+                  <span class="font-body text-body-sm tabular-nums text-right" data-design-text-token="body-sm">6,450 sq. ft.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property 3 -->
+          <article data-property-card data-location="Financial District" data-type="Sky Residence" data-price="11.4" data-name="Aurelia Horizon Residence" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+            <div class="relative aspect-[4/3] overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCKqYBX-PVdA2sMwJfhJGVYOEl-es6H5NaYZgo2GL_DUx0-THaWS_fkHmCcrI_-Dn8oRv8J6WGiaLkP2GCwhn48BTKalwcCdQaBsgeVNw3CH1bo_8U4M7MkfvwgroMBVwzZikuj4KqLnbhOrypollKDi6E5p58eJvwzzcTl3JfeGH-dlsiJyZu1qF_oLJLkCynCaW1WRp3wiUzMmEeJ93AnHDW4Y2ZIoUkJfz6D6RoZf_vGv0davCKHiFxil1L40w" alt="Aurelia Horizon Residence in Financial District" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="2e08bedf2d76e473===../../images/prop_financial_skyhome.jpg">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-sm bg-light-surface/95 text-light-on-surface border border-light-outline-variant font-body text-label-sm uppercase tracking-wider">Sky Residence</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-body text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">Financial District, Hyderabad</p>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Aurelia Horizon Residence</h3>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-baseline justify-between">
+                  <p class="font-headline text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">₹ 11.40 Cr</p>
+                  <button type="button" class="enquire-property-btn font-body text-label-lg text-light-secondary hover:text-light-primary transition-colors">Enquire →</button>
+                </div>
+                <div class="pt-gutter-md border-t border-light-outline-variant grid grid-cols-3 gap-gutter-sm text-light-on-surface-variant">
+                  <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">4 Beds</span>
+                  <span class="font-body text-body-sm tabular-nums text-center" data-design-text-token="body-sm">4 Baths</span>
+                  <span class="font-body text-body-sm tabular-nums text-right" data-design-text-token="body-sm">4,800 sq. ft.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property 4 -->
+          <article data-property-card data-location="Jubilee Hills" data-type="Villa" data-price="31.0" data-name="Banyan Court Manor" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+            <div class="relative aspect-[4/3] overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqoW1thcDEGt8rdrlhQYpdOr44J4rabOB4HRiZ8_dZ3w786vkW6dWwtSCjBI3GvC7lGjrySSB2aL06ywOp8d77No8zyAxjs1xe_1jIZvZLGMo_E1OpJjfPQtQXRdiH7tEu8x15nOG23xA6sq3ErCMiyZFMzdsqIG5_d8-ai897iR0PFz4BXmxUVnFRui6sr9Hzeck8QSML5Ll0hc4oCr644Wv_tL6V-KJi6G-o_Q1bfgYUYWW7giXXIFNhcg" alt="Banyan Court Manor in Jubilee Hills" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="d6f5e901faf1d3e3===../../images/prop_jubilee_manor.jpg">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-sm bg-light-surface/95 text-light-on-surface border border-light-outline-variant font-body text-label-sm uppercase tracking-wider">Villa</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-body text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">Jubilee Hills, Hyderabad</p>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Banyan Court Manor</h3>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-baseline justify-between">
+                  <p class="font-headline text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">₹ 31.00 Cr</p>
+                  <button type="button" class="enquire-property-btn font-body text-label-lg text-light-secondary hover:text-light-primary transition-colors">Enquire →</button>
+                </div>
+                <div class="pt-gutter-md border-t border-light-outline-variant grid grid-cols-3 gap-gutter-sm text-light-on-surface-variant">
+                  <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">6 Beds</span>
+                  <span class="font-body text-body-sm tabular-nums text-center" data-design-text-token="body-sm">7 Baths</span>
+                  <span class="font-body text-body-sm tabular-nums text-right" data-design-text-token="body-sm">11,500 sq. ft.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property 5 -->
+          <article data-property-card data-location="Banjara Hills" data-type="Villa" data-price="19.25" data-name="The Travertine Pavilion" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+            <div class="relative aspect-[4/3] overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDvasAoKeT-T7W3zlEIx0o-ACOB_e4HTqCNBg3L-m-XOJ1CXDiGXbC7P2uVU-4yioxRSRTQtj6lp_20Mtk2qTKcN_bR2XVcT9Qeqlw8DzB07f3w6y-tYcn19jMvckpDm9kacfK8fHKqcwe1_ZHXgvRcRRWvUMWfyEu3XLbeF2uyEQwWM0qG8IAU9ENnuojSbV_YzKo6DQDMo8M25LBnNEVGm7nnjCVEHVHVWWxIkwUdhxMw4OjedfsSDg9L18bGjBM" alt="The Travertine Pavilion in Banjara Hills" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="0ef3eea63885c52d===../../images/prop_banjara_courtyard.jpg">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-sm bg-light-surface/95 text-light-on-surface border border-light-outline-variant font-body text-label-sm uppercase tracking-wider">Villa</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-body text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">Banjara Hills, Hyderabad</p>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">The Travertine Pavilion</h3>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-baseline justify-between">
+                  <p class="font-headline text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">₹ 19.25 Cr</p>
+                  <button type="button" class="enquire-property-btn font-body text-label-lg text-light-secondary hover:text-light-primary transition-colors">Enquire →</button>
+                </div>
+                <div class="pt-gutter-md border-t border-light-outline-variant grid grid-cols-3 gap-gutter-sm text-light-on-surface-variant">
+                  <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">5 Beds</span>
+                  <span class="font-body text-body-sm tabular-nums text-center" data-design-text-token="body-sm">5 Baths</span>
+                  <span class="font-body text-body-sm tabular-nums text-right" data-design-text-token="body-sm">7,600 sq. ft.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property 6 -->
+          <article data-property-card data-location="Financial District" data-type="Duplex" data-price="9.6" data-name="The Meridian Duplex" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+            <div class="relative aspect-[4/3] overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBhGU561OJED3mIXlSt8GcenrqsEZTpY4FPYx9GgSXL320p7G2uzQukI2pkctcJFqf676nXuEsRK0FM3TqAee41iglQodO6ujRZ1B_iNU8tVZw5ljsRor_Yytj9cs4QJ_DxJS9gfnt1dhOic7yHzfY_YJ2XsvRAbHiuIu9fkhIopR2mGXHD7XUGb8GAV7yFY4FZQtRMNLkflHjP0x-ESxdPKhtdU2QIfdPS-ZvlUH3JittcxB1tRjzeTDwN9ZQQ" alt="The Meridian Duplex in Financial District" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="6d63442fda4b8de8===../../images/prop_financial_duplex.jpg">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-sm bg-light-surface/95 text-light-on-surface border border-light-outline-variant font-body text-label-sm uppercase tracking-wider">Duplex</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-xs">
+                <p class="font-body text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">Financial District, Hyderabad</p>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">The Meridian Duplex</h3>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-baseline justify-between">
+                  <p class="font-headline text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">₹ 9.60 Cr</p>
+                  <button type="button" class="enquire-property-btn font-body text-label-lg text-light-secondary hover:text-light-primary transition-colors">Enquire →</button>
+                </div>
+                <div class="pt-gutter-md border-t border-light-outline-variant grid grid-cols-3 gap-gutter-sm text-light-on-surface-variant">
+                  <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">3 Beds</span>
+                  <span class="font-body text-body-sm tabular-nums text-center" data-design-text-token="body-sm">4 Baths</span>
+                  <span class="font-body text-body-sm tabular-nums text-right" data-design-text-token="body-sm">4,150 sq. ft.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty Filter State -->
+        <div id="empty-properties-state" class="py-gutter-2xl text-center border border-light-outline-variant rounded-md bg-light-surface-container-low" hidden>
+          <p class="font-headline text-headline-sm text-light-on-surface mb-2">No residences match your current filters.</p>
+          <p class="font-body text-body-md text-light-on-surface-variant mb-4">Adjust your budget or enclave selection to view all curated homes.</p>
+          <button id="empty-reset-btn" type="button" class="px-gutter-lg py-2.5 rounded-sm bg-light-primary text-light-on-primary font-body text-label-lg">View All Properties</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-section lg:py-section-lg px-gutter-lg bg-light-surface-container-low border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-center">
+        <div class="lg:col-span-5">
+          <div class="relative aspect-[3/4] rounded-md overflow-hidden border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDcVPetgjcRZHOlrpEaPXr5e67j-2kejNGCOzukAlkCzxRB93t7o6rx08nz9ZEsMo2kj3HDxQ6syzJsap0RMj4divajnFfDg0ATuOz16kwB8_uRhjSJP1IfL5WykE4pRybYCWiPcR3s3OpEpGsSYErVuN7YwUTJJ5zsvynKRqvq43LVFDuJ8vY2W5b515tTt5cmwNu-yc-3a196MuluRnFNa_wfeituyFc6UjgKY-IA38MfLTSoZfBdFk182w" alt="Sunlit architectural atrium with travertine staircase" class="w-full h-full object-cover" data-stitch-original-src="1d39c973dbbb9aa2===../../images/about_architecture.jpg">
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm">
+            <span class="w-8 h-px bg-champagne-gold"></span>
+            <span class="font-body text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">About Aurelia Estates</span>
+          </div>
+
+          <h2 class="font-headline text-headline-lg-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+            Architecture, Discretion, and Enduring Value.
+          </h2>
+
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            Aurelia Estates is a fictional luxury property agency concept dedicated to connecting discerning buyers with homes of genuine architectural merit. Every residence in our portfolio is selected for its spatial proportion, natural light, and lasting craftsmanship.
+          </p>
+
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+            Whether advising on a quiet courtyard villa in Jubilee Hills or an elevated sky residence overlooking Hyderabad&#39;s skyline, our approach pairs unhurried personal attention with clear, methodical guidance from initial viewing to handover.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg pt-gutter-lg border-t border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-headline text-headline-md text-light-primary">Private</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant">By-appointment viewings tailored to your schedule</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-headline text-headline-md text-light-primary">Curated</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant">Focus on design-led villas and penthouses</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-headline text-headline-md text-light-primary">Advisory</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant">Clear valuation and transaction support</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-section lg:py-section-lg px-gutter-lg">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-2xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <span class="font-body text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">Our Services</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+            Bespoke Property Advisory
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Comprehensive representation across acquisition, disposition, private leasing, and strategic real estate consultation.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Service 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between h-full p-gutter-xl bg-light-surface-container-low border border-light-outline-variant rounded-md gap-gutter-lg hover:border-champagne-gold transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">key</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Buying Properties</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Discreet search, private tours, and acquisition guidance for signature homes and off-market residences.
+              </p>
+            </div>
+            <footer>
+              <a href="#contact" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Discuss Acquisition</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Service 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between h-full p-gutter-xl bg-light-surface-container-low border border-light-outline-variant rounded-md gap-gutter-lg hover:border-champagne-gold transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">real_estate_agent</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Selling Properties</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Editorial presentation, bespoke architectural photography, and qualified buyer introductions for discerning owners.
+              </p>
+            </div>
+            <footer>
+              <a href="#contact" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Request Valuation</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Service 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between h-full p-gutter-xl bg-light-surface-container-low border border-light-outline-variant rounded-md gap-gutter-lg hover:border-champagne-gold transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">apartment</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Renting Properties</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Executive and diplomatic long-term leasing for furnished villas, penthouses, and serviced residences.
+              </p>
+            </div>
+            <footer>
+              <a href="#contact" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore Leasing</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Service 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between h-full p-gutter-xl bg-light-surface-container-low border border-light-outline-variant rounded-md gap-gutter-lg hover:border-champagne-gold transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">architecture</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Property Consultation</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Neighbourhood intelligence, portfolio planning, and architectural due diligence tailored to your long-term goals.
+              </p>
+            </div>
+            <footer>
+              <a href="#contact" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Book Consultation</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-section lg:py-section-lg px-gutter-lg bg-light-primary-container text-light-on-primary-container">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-2xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <span class="font-body text-label-md uppercase tracking-widest text-champagne-gold-soft" data-design-text-token="label-md">The Aurelia Standard</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary text-balance" data-design-text-token="headline-lg">
+            Why Discerning Clients Choose Us
+          </h2>
+          <p class="font-body text-body-md text-light-on-primary-container text-pretty" data-design-text-token="body-md">
+            Every engagement is built around clarity, discretion, and thoughtful stewardship.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-md pt-gutter-lg border-t border-champagne-gold/40">
+            <span class="material-symbols-outlined text-headline-md text-champagne-gold-soft" aria-hidden="true">support_agent</span>
+            <h3 class="font-headline text-headline-sm text-light-on-primary">Personalized Assistance</h3>
+            <p class="font-body text-body-md text-light-on-primary-container text-pretty">
+              Dedicated senior advisors who tailor every shortlist and private viewing to your exact architectural preferences.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md pt-gutter-lg border-t border-champagne-gold/40">
+            <span class="material-symbols-outlined text-headline-md text-champagne-gold-soft" aria-hidden="true">diamond</span>
+            <h3 class="font-headline text-headline-sm text-light-on-primary">Curated Property Collections</h3>
+            <p class="font-body text-body-md text-light-on-primary-container text-pretty">
+              We represent a focused portfolio of residences chosen for design integrity, privacy, and enduring neighbourhood appeal.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md pt-gutter-lg border-t border-champagne-gold/40">
+            <span class="material-symbols-outlined text-headline-md text-champagne-gold-soft" aria-hidden="true">verified</span>
+            <h3 class="font-headline text-headline-sm text-light-on-primary">Transparent Communication</h3>
+            <p class="font-body text-body-md text-light-on-primary-container text-pretty">
+              Straightforward documentation, clear pricing perspectives, and honest counsel at every stage of the conversation.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md pt-gutter-lg border-t border-champagne-gold/40">
+            <span class="material-symbols-outlined text-headline-md text-champagne-gold-soft" aria-hidden="true">handshake</span>
+            <h3 class="font-headline text-headline-sm text-light-on-primary">Professional Support</h3>
+            <p class="font-body text-body-md text-light-on-primary-container text-pretty">
+              Coordinated assistance across legal review, property inspection, and seamless transition into your new residence.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Property Gallery Section -->
+    <section id="gallery" class="py-section lg:py-section-lg px-gutter-lg">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-2xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-body text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">Architectural Study</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Property Gallery
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+            Studies in travertine, teakwood, natural light, and serene landscape architecture across our showcase residences.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg">
+          <figure class="md:col-span-8 group relative overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container">
+            <div class="aspect-[16/9] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpRrGnRpLFSzN-BnBtzxRUWkF_F1erkcETdXhyippc9B72q59GI1ia9FXj4rtLQnA66uagvT3ET-DpoAyXI_XxIBEedvyykCL9IN5kU2OhbvGPpW3ZkPHPPiKutoId4FmH0UEkcHCAMdKMMcIRh2kSUuMymFIHf8UD2t8uSiWa1llOWIhqCpSp2OFcZxy12KKYiGHp-JZx9Gn6EZOJN9qbfFMYvzhF7qNtFNndh0mdRIqSBvc" alt="Minimalist infinity lap pool at twilight" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="ad5c937ef2a6f73c===../../images/gallery_pool.jpg">
+            </div>
+            <figcaption class="p-gutter-md bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-headline text-title-md text-light-on-surface">Twilight Infinity Court</span>
+              <span class="font-body text-label-md uppercase tracking-wider text-light-secondary">Villa Exterior</span>
+            </figcaption>
+          </figure>
+
+          <figure class="md:col-span-4 group relative overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container">
+            <div class="aspect-[4/3] md:aspect-auto md:h-64 lg:h-80 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCrYGathu_90_BXZnJOkNJajVHrjOKQ7dxcMDPsuwTZxqZ2HTYCUPixhM-KVV8WU-q-OfHFCOZBANPclkZABsR5S1b7j1GeFWSOzBNkkVYdrMwek7ZEzuhDfymg1x60pU1_cbMQlokS-cL1NQL8Td5ICQ0F0DzWmJ9AJkfq-Ad8xstpd8e3fPjm17G0HrmZMCTz9iGnvR5El1YGqqSJDoFKsN-HF4u0f0r-eMPeD-QKHEW3mOL3gt0" alt="Cantilevered stone and teakwood architectural detail" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="e9b4e32285b2f5c5===../../images/gallery_facade.jpg">
+            </div>
+            <figcaption class="p-gutter-md bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-headline text-title-md text-light-on-surface">Travertine &amp; Teak Soffits</span>
+              <span class="font-body text-label-md uppercase tracking-wider text-light-secondary">Detail</span>
+            </figcaption>
+          </figure>
+
+          <figure class="md:col-span-6 group relative overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDA8wHNzEcyNHYej4oRRHPul-IKt503brAQVU2As0jhshwZRoVqYS_3-6m9F2m60nIq41Lf0X5ILteKZaWgbUxnZWegyv7UtY4U6kSfFISNJ5gm1eLyBJaKd-Rg25Qgnu70bCQ_QS2fkgUYy3trvCOWeypthrkRaJGQ55dwLCzSWEGALl376kAp0jSbnaJlwAlhFaREqYKFHBdidl6pfEAVQjYd5imiAVpxe3opz6738KBSCtHVNt5ksw" alt="Bespoke marble and forest green cabinetry kitchen" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="1dfc4fc71e820247===../../images/gallery_kitchen.jpg">
+            </div>
+            <figcaption class="p-gutter-md bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-headline text-title-md text-light-on-surface">Calacatta &amp; Forest Joinery</span>
+              <span class="font-body text-label-md uppercase tracking-wider text-light-secondary">Culinary Space</span>
+            </figcaption>
+          </figure>
+
+          <figure class="md:col-span-6 group relative overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAG7SQWPfOr50bSW0OxSUOGqZfKSSGbABrQDbRiugP-v__4mdbEJ5JtR3QE0LowHXMG6WyJRNCP-fSDSat7cmviwmFjLkonu-gLKwxBzyba-hUAckL4HzR-BySgw8HvYpDRIb6OwcAYx7ZL9L1Xk0E-iUnV-64sjLCuzxUNE4sUOT7E-3z23GiUgSFzEtPYFtdxDB3zW1FI9OGBZXGqE2yjaW3CihGVv9MIg3zD3zw7bUDDsueKIA" alt="Primary bedroom suite opening onto private garden terrace" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105" data-stitch-original-src="8f60a1f9565fc522===../../images/gallery_suite.jpg">
+            </div>
+            <figcaption class="p-gutter-md bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-headline text-title-md text-light-on-surface">Garden-Facing Primary Suite</span>
+              <span class="font-body text-label-md uppercase tracking-wider text-light-secondary">Interior</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Journal Strip -->
+    <section id="journal" class="py-section px-gutter-lg bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">The Aurelia Journal</span>
+          <h2 class="font-headline text-headline-md text-light-on-surface">Perspectives on Architecture &amp; Living</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+          <article class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+            <span class="font-body text-label-md uppercase tracking-wider text-light-secondary">Architecture</span>
+            <h3 class="font-headline text-headline-sm text-light-on-surface">Designing for Hyderabad&#39;s Tropical Light</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">How deep verandahs, shaded water courts, and natural stone keep contemporary villas cool year-round.</p>
+          </article>
+          <article class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+            <span class="font-body text-label-md uppercase tracking-wider text-light-secondary">Enclaves</span>
+            <h3 class="font-headline text-headline-sm text-light-on-surface">Inside Jubilee Hills&#39; Quietest Lanes</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Exploring the enduring appeal of mature tree canopies, granite outcrops, and low-density estate plots.</p>
+          </article>
+          <article class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+            <span class="font-body text-label-md uppercase tracking-wider text-light-secondary">Materials</span>
+            <h3 class="font-headline text-headline-sm text-light-on-surface">The Quiet Permanence of Honed Travertine</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Why tactile, unpolished natural surfaces age with grace in modern Indian residences.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enquiry Section -->
+    <section id="contact" class="py-section lg:py-section-lg px-gutter-lg border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-start">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm">
+            <span class="w-8 h-px bg-champagne-gold"></span>
+            <span class="font-body text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">Private Concierge</span>
+          </div>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+            Arrange a Private Viewing
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+            Share your requirements with our advisory desk to schedule a private walkthrough or request an architectural dossier.
+          </p>
+
+          <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary mt-0.5" aria-hidden="true">location_on</span>
+              <div>
+                <p class="font-body text-label-lg text-light-on-surface">Jubilee Hills Studio (Fictional)</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Plot 45, Road No. 45, Jubilee Hills, Hyderabad 500033</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary mt-0.5" aria-hidden="true">mail</span>
+              <div>
+                <p class="font-body text-label-lg text-light-on-surface">Advisory Desk</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">concierge@aureliaestates.example</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary mt-0.5" aria-hidden="true">call</span>
+              <div>
+                <p class="font-body text-label-lg text-light-on-surface">Telephone</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">+91 40 0000 0190</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg md:p-gutter-2xl">
+          <form id="enquiry-form" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+            <!-- Name -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Full Name</span>
+              <input id="enquiry-name" type="text" required placeholder="Ananya Deshmukh" class="w-full px-gutter-md py-3 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary transition-colors duration-state-change">
+            </label>
+
+            <!-- Email -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Email Address</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-md pointer-events-none">mail</span>
+                <input id="enquiry-email" type="email" required placeholder="ananya@domain.com" inputmode="email" class="w-full pl-10 pr-gutter-md py-3 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary transition-colors duration-state-change">
+              </div>
+            </label>
+
+            <!-- Phone Number -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Phone Number</span>
+              <input id="enquiry-phone" type="tel" required placeholder="+91 98000 00000" inputmode="tel" class="w-full px-gutter-md py-3 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary transition-colors duration-state-change">
+            </label>
+
+            <!-- Property Interest -->
+            <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Property Interest</span>
+              <select id="enquiry-interest" class="w-full px-gutter-md py-3 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary transition-colors duration-state-change">
+                <option value="General Advisory">General Portfolio Advisory</option>
+                <option value="The Verandah Estate">The Verandah Estate (Jubilee Hills)</option>
+                <option value="Sovereign Sky Penthouse">Sovereign Sky Penthouse (Banjara Hills)</option>
+                <option value="Aurelia Horizon Residence">Aurelia Horizon Residence (Financial District)</option>
+                <option value="Banyan Court Manor">Banyan Court Manor (Jubilee Hills)</option>
+                <option value="The Travertine Pavilion">The Travertine Pavilion (Banjara Hills)</option>
+                <option value="The Meridian Duplex">The Meridian Duplex (Financial District)</option>
+              </select>
+            </label>
+
+            <!-- Message -->
+            <label class="sm:col-span-2 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Message</span>
+              <textarea id="enquiry-message" rows="4" placeholder="Share preferred viewing dates, residence criteria, or consultation questions..." class="w-full px-gutter-md py-3 rounded-sm bg-light-surface border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary transition-colors duration-state-change"></textarea>
+            </label>
+
+            <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm">
+              <span class="font-body text-body-sm text-light-on-surface-variant">Portfolio demo form — no personal data is transmitted.</span>
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-sm bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne-gold transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Send Enquiry</span>
+              </button>
+            </div>
+          </form>
+
+          <div id="enquiry-confirmation" class="mt-gutter-lg p-gutter-md rounded-sm bg-light-surface-container-low border border-champagne-gold text-light-on-surface" hidden>
+            <p class="font-body text-body-md"><strong class="font-medium text-light-primary">Enquiry Recorded (Demo):</strong> Thank you. In a live deployment, your interest in <span id="confirmed-property" class="font-medium"></span> would be routed to an Aurelia Estates advisor.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-inverse-surface text-light-inverse-on-surface py-section px-gutter-lg border-t border-champagne-gold/30">
+    <div class="max-w-7xl mx-auto flex flex-col gap-gutter-2xl">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <!-- Brand Column -->
+        <div class="md:col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <svg class="w-8 h-8 text-champagne-gold shrink-0" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="2" y="2" width="36" height="36" rx="2" stroke="currentColor" stroke-width="1.5"></rect>
+              <path d="M12 30L20 10L28 30" stroke="#F3F0EB" stroke-width="1.75" stroke-linecap="square"></path>
+              <path d="M15 23H25" stroke="currentColor" stroke-width="1.5"></path>
+            </svg>
+            <span class="font-headline text-headline-sm text-light-inverse-on-surface">Aurelia Estates</span>
+          </div>
+          <p class="font-body text-body-sm text-light-inverse-on-surface/80 max-w-xs text-pretty">
+            Fictional luxury real estate advisory showcasing architectural villas, sky residences, and bespoke property services in Hyderabad.
+          </p>
+          <span class="inline-flex w-fit px-3 py-1 rounded-sm border border-champagne-gold/50 text-champagne-gold-soft font-body text-label-sm uppercase tracking-widest">
+            Concept Website – Portfolio Demo
+          </span>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-body text-label-md uppercase tracking-widest text-champagne-gold-soft mb-gutter-xs">Navigation</h3>
+          <a href="#home" class="font-body text-body-sm text-light-inverse-on-surface/80 hover:text-champagne-gold-soft transition-colors">Home</a>
+          <a href="#properties" class="font-body text-body-sm text-light-inverse-on-surface/80 hover:text-champagne-gold-soft transition-colors">Properties</a>
+          <a href="#about" class="font-body text-body-sm text-light-inverse-on-surface/80 hover:text-champagne-gold-soft transition-colors">About</a>
+          <a href="#services" class="font-body text-body-sm text-light-inverse-on-surface/80 hover:text-champagne-gold-soft transition-colors">Services</a>
+          <a href="#journal" class="font-body text-body-sm text-light-inverse-on-surface/80 hover:text-champagne-gold-soft transition-colors">Journal</a>
+          <a href="#contact" class="font-body text-body-sm text-light-inverse-on-surface/80 hover:text-champagne-gold-soft transition-colors">Contact</a>
+        </div>
+
+        <!-- Contact Details -->
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-body text-label-md uppercase tracking-widest text-champagne-gold-soft mb-gutter-xs">Contact</h3>
+          <p class="font-body text-body-sm text-light-inverse-on-surface/80">Plot 45, Road No. 45<br>Jubilee Hills, Hyderabad 500033</p>
+          <p class="font-body text-body-sm text-light-inverse-on-surface/80">concierge@aureliaestates.example</p>
+          <p class="font-body text-body-sm text-light-inverse-on-surface/80 tabular-nums">+91 40 0000 0190</p>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-body text-label-md uppercase tracking-widest text-champagne-gold-soft mb-gutter-xs">Follow</h3>
+          <div class="flex items-center gap-gutter-md">
+            <a href="#contact" aria-label="Instagram" class="w-9 h-9 rounded-full border border-light-inverse-on-surface/30 flex items-center justify-center text-light-inverse-on-surface hover:border-champagne-gold hover:text-champagne-gold-soft transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </a>
+            <a href="#contact" aria-label="LinkedIn" class="w-9 h-9 rounded-full border border-light-inverse-on-surface/30 flex items-center justify-center text-light-inverse-on-surface hover:border-champagne-gold hover:text-champagne-gold-soft transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="#contact" aria-label="YouTube" class="w-9 h-9 rounded-full border border-light-inverse-on-surface/30 flex items-center justify-center text-light-inverse-on-surface hover:border-champagne-gold hover:text-champagne-gold-soft transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <rect x="2" y="5" width="20" height="14" rx="4"></rect>
+                <polygon points="10 9 16 12 10 15" fill="currentColor" stroke="none"></polygon>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg border-t border-light-inverse-on-surface/20 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-sm text-light-inverse-on-surface/70">© 2026 Aurelia Estates. Fictional Portfolio Demonstration Project.</p>
+        <p class="font-body text-body-sm text-light-inverse-on-surface/70">All property listings and figures are illustrative.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile Menu Toggle
+    (function () {
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', function () {
+          var isHidden = mobileMenu.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenu.removeAttribute('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileMenu.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+        var links = mobileMenu.querySelectorAll('.mobile-nav-link');
+        links.forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Property Search Filtering
+      var searchForm = document.getElementById('property-search-form');
+      var locationSel = document.getElementById('filter-location');
+      var typeSel = document.getElementById('filter-type');
+      var minSel = document.getElementById('filter-min-budget');
+      var maxSel = document.getElementById('filter-max-budget');
+      var cards = document.querySelectorAll('[data-property-card]');
+      var countLabel = document.getElementById('property-count-label');
+      var resetBtn = document.getElementById('reset-filters-btn');
+      var emptyState = document.getElementById('empty-properties-state');
+      var emptyResetBtn = document.getElementById('empty-reset-btn');
+      var grid = document.getElementById('properties-grid');
+
+      function applyFilters(scrollToGrid) {
+        var loc = locationSel.value;
+        var type = typeSel.value;
+        var minB = parseFloat(minSel.value) || 0;
+        var maxB = parseFloat(maxSel.value) || 999;
+        var visible = 0;
+
+        cards.forEach(function (card) {
+          var cLoc = card.getAttribute('data-location');
+          var cType = card.getAttribute('data-type');
+          var cPrice = parseFloat(card.getAttribute('data-price'));
+          var match = (loc === 'all' || cLoc === loc) &&
+                      (type === 'all' || cType === type) &&
+                      (cPrice >= minB && cPrice <= maxB);
+          if (match) {
+            card.removeAttribute('hidden');
+            visible++;
+          } else {
+            card.setAttribute('hidden', '');
+          }
+        });
+
+        countLabel.textContent = 'Showing ' + visible + ' of ' + cards.length + ' residences';
+        var isFiltered = loc !== 'all' || type !== 'all' || minB > 0 || maxB < 999;
+        if (isFiltered) {
+          resetBtn.removeAttribute('hidden');
+        } else {
+          resetBtn.setAttribute('hidden', '');
+        }
+
+        if (visible === 0) {
+          grid.setAttribute('hidden', '');
+          emptyState.removeAttribute('hidden');
+        } else {
+          grid.removeAttribute('hidden');
+          emptyState.setAttribute('hidden', '');
+        }
+
+        if (scrollToGrid) {
+          document.getElementById('properties').scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+
+      function resetAll() {
+        locationSel.value = 'all';
+        typeSel.value = 'all';
+        minSel.value = '0';
+        maxSel.value = '999';
+        applyFilters(false);
+      }
+
+      if (searchForm) {
+        searchForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          applyFilters(true);
+        });
+      }
+      if (resetBtn) resetBtn.addEventListener('click', resetAll);
+      if (emptyResetBtn) emptyResetBtn.addEventListener('click', resetAll);
+
+      // Enquire button pre-fill
+      var enquireBtns = document.querySelectorAll('.enquire-property-btn');
+      var interestSelect = document.getElementById('enquiry-interest');
+      enquireBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var card = btn.closest('[data-property-card]');
+          if (card && interestSelect) {
+            interestSelect.value = card.getAttribute('data-name');
+          }
+          document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      // Enquiry Form Demo Confirmation
+      var enquiryForm = document.getElementById('enquiry-form');
+      var confirmation = document.getElementById('enquiry-confirmation');
+      var confirmedProp = document.getElementById('confirmed-property');
+      if (enquiryForm && confirmation && confirmedProp) {
+        enquiryForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          confirmedProp.textContent = interestSelect ? interestSelect.value : 'Aurelia Estates';
+          confirmation.removeAttribute('hidden');
+          enquiryForm.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

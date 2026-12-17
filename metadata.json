@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Estates",
+  "description": "Luxury real estate showcase and architectural residences portfolio in Hyderabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
